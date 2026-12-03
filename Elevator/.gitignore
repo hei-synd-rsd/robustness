@@ -1,0 +1,15 @@
+**/.mxproject
+**/.settings/
+**/Debug/
+**/Release/
+*.pro.user
+trace.tag
+**/build/
+01-work/Elevator/ide-vscode-west/framework-zephyr/Pipfile.lock
+**/framework-zephyr/framework
+~*.docx
+02-deployment/scripts/Pipfile.lock
+__pycache__
+
+# Ignore VSCode settings at project root
+/.vscode/settings.json
